@@ -1,0 +1,6 @@
+.searchWrap{display:flex;gap:12px;align-items:end;flex-wrap:wrap;background:transparent;padding:10px 0}
+.control{display:flex;flex-direction:column;min-width:180px}
+.control label{font-size:0.8rem;color:var(--muted);margin-bottom:6px}
+.control select{padding:8px;border-radius:8px;border:1px solid #ddd;background:#fff}
+.actions{margin-left:auto}
+.clearBtn{padding:8px 12px;border-radius:8px;border:1px solid #ddd;background:#fff;cursor:pointer}

@@ -1,0 +1,7 @@
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.card{background:var(--card);padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(15,15,15,0.04);border:1px solid #eee}
+.title{margin:0 0 6px 0;font-size:1.05rem}
+.meta{margin:0 0 8px 0;color:var(--muted);font-size:0.85rem}
+.desc{margin:0 0 10px 0}
+.footer{font-size:0.85rem;color:var(--muted)}
+.empty{padding:20px;text-align:center;color:var(--muted)}
